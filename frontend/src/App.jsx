@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import CreatePost from "./components/CreatePost";
 import PostCard from "./components/PostCard";
 
-const API = "http://localhost:5000/api";
+const API = import.meta.env.VITE_API_URL || "http://localhost:5000/api";
 
 function App() {
   const [user, setUser] = useState(

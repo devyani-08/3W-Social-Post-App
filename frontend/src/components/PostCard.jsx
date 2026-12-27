@@ -1,3 +1,6 @@
+const SERVER_URL = (
+  import.meta.env.VITE_API_URL || "http://localhost:5000/api"
+).replace(/\/api\/?$/, "");
 
 function PostCard({ post, onLike, onComment, currentUser }) {
   const [comment, setComment] = React.useState("");
@@ -19,7 +22,7 @@ function PostCard({ post, onLike, onComment, currentUser }) {
       {post.image && (
         <img
           className="post-image"
-          src={`http://localhost:5000${post.image}`}
+         src={`${SERVER_URL}${post.image}`}
           alt="Post"
         />
       )}
