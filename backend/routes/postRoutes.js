@@ -4,7 +4,7 @@ const multer = require("multer");
 const path = require("path");
 const fs = require("fs");
 
-const Post = require("../models/post");
+const Post = require("../models/Post");
 const authMiddleware = require("../middleware/authMiddleware");
 
 const router = express.Router();
