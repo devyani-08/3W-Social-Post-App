@@ -8,7 +8,7 @@ const mongoose = require("mongoose");
 const cors = require("cors");
 require("dotenv").config();
 
-const authRoutes = require("./routes/authroutes");
+const authRoutes = require("./routes/authRoutes");
 const app = express();
 
 
@@ -40,3 +40,4 @@ mongoose
     .catch((error) => {
         console.error("MongoDB connection error:", error.message);
     });
+
